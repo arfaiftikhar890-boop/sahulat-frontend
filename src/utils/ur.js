@@ -1,0 +1,87 @@
+// Urdu translations. Keys match t('key', 'English default') calls in the code.
+// Missing keys fall back to the English default, so the UI never breaks.
+export default {
+  'brand.name': 'سہولت', 'brand.tagline': 'ہر ضرورت، ایک جگہ۔',
+  // navigation
+  'nav.services': 'خدمات', 'nav.how': 'یہ کیسے کام کرتا ہے', 'nav.track': 'بکنگ ٹریک کریں', 'nav.login': 'لاگ اِن', 'nav.register': 'سائن اپ', 'nav.dashboard': 'ڈیش بورڈ', 'nav.myDashboard': 'میرا ڈیش بورڈ',
+  'nav.newBooking': 'نئی بکنگ', 'nav.bookings': 'میری بکنگز', 'nav.allBookings': 'بکنگز', 'nav.wallet': 'والٹ', 'nav.profile': 'پروفائل', 'nav.jobs': 'کام', 'nav.earnings': 'آمدنی', 'nav.providers': 'فراہم کنندگان',
+  'nav.users': 'صارفین', 'nav.analytics': 'تجزیات', 'nav.reports': 'رپورٹس', 'nav.logout': 'لاگ آؤٹ', 'nav.home': 'ہوم',
+  // common
+  'common.hello': 'السلام علیکم،', 'common.verified': 'تصدیق شدہ', 'common.retry': 'دوبارہ کوشش کریں', 'common.cancel': 'منسوخ کریں', 'common.confirm': 'تصدیق کریں', 'common.view': 'دیکھیں', 'common.book': 'بُک کریں',
+  'common.search': 'تلاش', 'common.seeAll': 'سب دیکھیں', 'common.from': 'شروع', 'common.all': 'سب', 'common.allCities': 'تمام شہر', 'common.city': 'شہر', 'common.area': 'علاقہ', 'common.save': 'تبدیلیاں محفوظ کریں',
+  'common.status': 'حالت', 'common.done': 'ہو گیا', 'common.pageOf': 'صفحہ {p} از {n}', 'common.name': 'نام', 'common.phone': 'فون', 'common.date': 'تاریخ', 'common.tracking': 'ٹریکنگ',
+  // statuses & roles
+  'status.REQUESTED': 'درخواست دی گئی', 'status.ACCEPTED': 'قبول', 'status.ON_THE_WAY': 'راستے میں', 'status.IN_PROGRESS': 'کام جاری', 'status.COMPLETED': 'مکمل', 'status.CANCELLED': 'منسوخ',
+  'status.PENDING': 'زیرِ جائزہ', 'status.VERIFIED': 'تصدیق شدہ', 'status.REJECTED': 'مسترد', 'status.PAID': 'ادا شدہ', 'status.UNPAID': 'غیر ادا شدہ', 'status.REFUNDED': 'واپس شدہ', 'status.SUCCESSFUL': 'کامیاب',
+  'status.SUSPENDED': 'معطل', 'status.ACTIVE': 'فعال', 'role.CUSTOMER': 'گاہک', 'role.PROVIDER': 'فراہم کنندہ', 'role.ADMIN': 'ایڈمن',
+  // auth
+  'auth.loginTitle': 'خوش آمدید', 'auth.loginSub': 'اپنی خدمات بُک اور ٹریک کرنے کے لیے لاگ اِن کریں۔', 'auth.email': 'ای میل', 'auth.password': 'پاس ورڈ', 'auth.noAccount': 'سہولت پر نئے ہیں؟',
+  'auth.welcomeBack': 'خوش آمدید، {name}!', 'auth.demo': 'ڈیمو اکاؤنٹس (پاس ورڈ سیڈنگ کے دوران طے ہوتا ہے)', 'auth.registerTitle': 'اپنا اکاؤنٹ بنائیں', 'auth.roleCustomer': 'مجھے خدمت چاہیے',
+  'auth.roleProvider': 'میں خدمت فراہم کرتا ہوں', 'auth.name': 'پورا نام', 'auth.phone': 'موبائل نمبر', 'auth.haveAccount': 'پہلے سے اکاؤنٹ ہے؟', 'auth.created': 'اکاؤنٹ بن گیا۔ سہولت میں خوش آمدید!', 'auth.loggedOut': 'آپ لاگ آؤٹ ہو گئے',
+  'val.required': 'یہ خانہ ضروری ہے', 'val.short': 'بہت چھوٹا', 'val.phone': 'درست پاکستانی موبائل نمبر درج کریں', 'val.email': 'درست ای میل درج کریں', 'val.passHint': 'کم از کم 8 حروف، ایک حرف اور ایک عدد کے ساتھ', 'val.min10': 'براہ کرم کم از کم 10 حروف لکھیں',
+  // landing
+  'landing.title': 'روزمرہ خدمات، اب آسان۔', 'landing.subtitle': 'قابلِ اعتماد گھریلو خدمات، صحت اور روزمرہ مدد بُک کریں — سب ایک ہی جگہ۔', 'landing.search': 'آزمائیں: “پلمبر”، “اے سی کی مرمت” یا “ٹیوٹر”',
+  'landing.pill1': 'تصدیق شدہ فراہم کنندگان', 'landing.pill2': 'مقررہ قیمتیں', 'landing.pill3': 'لائیو ٹریکنگ', 'landing.previewTitle': 'کچن کے نل کی مرمت', 'landing.live': 'لائیو', 'landing.popular': 'مقبول خدمات',
+  'landing.how': 'سہولت کیسے کام کرتی ہے', 'landing.step': 'مرحلہ', 'landing.how1': 'خدمت تلاش کریں', 'landing.how1d': 'اپنے قریب تصدیق شدہ فراہم کنندگان تلاش کریں۔', 'landing.how2': 'بُک کریں اور لائیو ٹریک کریں',
+  'landing.how2d': 'وقت منتخب کریں اور اپنی بکنگ کو حقیقی وقت میں آگے بڑھتے دیکھیں۔', 'landing.how3': 'کام کے بعد ادائیگی کریں', 'landing.how3d': 'سہولت والٹ سے ادائیگی کریں اور QR والی رسید حاصل کریں۔',
+  'landing.why': 'سہولت ہی کیوں؟', 'landing.why1': 'تصدیق شدہ ماہرین', 'landing.why1d': 'ہر فراہم کنندہ شناختی کارڈ اور سرٹیفکیٹ جمع کراتا ہے جنہیں ہماری ٹیم جانچتی ہے۔', 'landing.why2': 'لائیو اپڈیٹس',
+  'landing.why2d': 'قبولیت سے تکمیل تک ہر مرحلے پر فوری اطلاع۔', 'landing.why3': 'آسان اور محفوظ ادائیگیاں', 'landing.why3d': 'قیمتیں پہلے سے طے ہوتی ہیں اور منسوخی پر رقم واپس ہو جاتی ہے۔', 'landing.why4': 'انگریزی اور اردو',
+  'landing.why4d': 'پوری ایپ دونوں زبانوں میں کام کرتی ہے، دائیں سے بائیں سمیت۔', 'landing.pros': 'اعلیٰ ریٹنگ والے تصدیق شدہ ماہرین', 'landing.testimonials': 'جو گھرانے سہولت سے بُک کرتے ہیں',
+  'landing.rev1': 'پلمبر ایک گھنٹے میں پہنچ گیا اور میں دیکھ سکتی تھی کہ وہ کب راستے میں ہے۔ اب بار بار فون کرنے کی ضرورت نہیں۔', 'landing.rev2': 'میں نے اگلی صبح کے لیے اے سی ٹیکنیشن بُک کیا۔ تصدیق سے پہلے قیمت واضح تھی۔',
+  'landing.rev3': 'اپنے بیٹے کے لیے قابلِ اعتماد ٹیوٹر ڈھونڈنے میں دو منٹ لگے۔ تصدیق شدہ نشان نے فیصلہ آسان کر دیا۔', 'landing.ctaTitle': 'کام نمٹانے کے لیے تیار ہیں؟',
+  'landing.ctaText': 'مفت اکاؤنٹ بنائیں اور دو منٹ سے کم میں اپنی پہلی خدمت بُک کریں۔ ماہرین بھی شامل ہو کر کمائی شروع کر سکتے ہیں۔', 'landing.ctaBook': 'خدمت بُک کریں', 'landing.ctaJoin': 'فراہم کنندہ کے طور پر شامل ہوں',
+  'footer.about': 'سہولت قابلِ اعتماد گھریلو خدمات، صحت اور روزمرہ مدد کو ایک جگہ لاتی ہے تاکہ پاکستان کا ہر گھرانہ اعتماد کے ساتھ بُک کر سکے۔', 'footer.explore': 'دریافت کریں', 'footer.join': 'فراہم کنندہ کے طور پر شامل ہوں',
+  'footer.contact': 'رابطہ', 'footer.rights': 'ہیکاتھون پروٹو ٹائپ — ادائیگیاں فرضی ہیں۔',
+  // services & providers
+  'services.title': 'خدمت تلاش کریں', 'services.sub': 'خدمت کے مطابق تلاش کریں، پھر شہر اور علاقے سے محدود کریں۔', 'services.search': 'خدمت یا فراہم کنندہ کا نام', 'services.empty': 'کوئی فراہم کنندہ نہیں ملا',
+  'services.emptyText': 'کوئی اور خدمت، شہر یا علاقہ آزمائیں۔', 'services.back': 'تمام خدمات', 'services.bookAny': 'کوئی بھی دستیاب فراہم کنندہ بُک کریں', 'services.providers': 'تصدیق شدہ فراہم کنندگان',
+  'services.noneYet': 'ابھی کوئی تصدیق شدہ فراہم کنندہ نہیں۔ آپ پھر بھی درخواست دے سکتے ہیں، پہلا دستیاب فراہم کنندہ اسے قبول کرے گا۔',
+  'provider.noBio': 'قابلِ اعتماد مقامی ماہر۔', 'provider.yrs': 'سال کا تجربہ', 'provider.askPrice': 'معیاری نرخ', 'provider.reviews': 'جائزے', 'provider.noReviews': 'ابھی کوئی جائزہ نہیں۔', 'provider.bookThis': 'اس فراہم کنندہ کو بُک کریں',
+  // provider area
+  'provider.details': 'آپ کی پیشہ ورانہ تفصیلات', 'provider.category': 'خدمت کی قسم', 'provider.experience': 'تجربے کے سال', 'provider.bio': 'مختصر تعارف', 'provider.cnic': 'شناختی کارڈ (تصویر یا PDF)', 'provider.certs': 'سرٹیفکیٹس',
+  'provider.photo': 'پروفائل تصویر', 'provider.fileHint': 'JPG، PNG، WEBP یا PDF، ہر ایک زیادہ سے زیادہ 5 MB۔ بکنگز صرف تصدیق شدہ فراہم کنندگان کو ملتی ہیں۔', 'provider.applied': 'درخواست جمع ہو گئی۔ ہم جلد آپ کے کاغذات کا جائزہ لیں گے۔',
+  'provider.applyTitle': 'فراہم کنندہ کی درخواست', 'provider.submitApp': 'درخواست جمع کرائیں', 'provider.suspended': 'آپ کا فراہم کنندہ پروفائل معطل ہے۔ بکنگز دوبارہ حاصل کرنے کے لیے سپورٹ سے رابطہ کریں۔',
+  'provider.needApply': 'بکنگز حاصل کرنے کے لیے اپنی درخواست مکمل کریں۔', 'provider.applyNow': 'ابھی درخواست دیں', 'provider.pendingMsg': 'آپ کے کاغذات کا جائزہ لیا جا رہا ہے۔ تصدیق ہوتے ہی آپ کو اطلاع مل جائے گی۔',
+  'provider.rejectedMsg': 'آپ کی درخواست مسترد کر دی گئی۔', 'provider.reapply': 'دوبارہ درخواست دیں', 'provider.verifiedMsg': 'آپ تصدیق شدہ ہیں۔ آپ کے علاقے کے نئے کام فوراً نظر آئیں گے۔', 'provider.settings': 'فراہم کنندہ کی ترتیبات',
+  'provider.rate': 'فی کام آپ کا نرخ (PKR)', 'provider.rateHint': 'خالی چھوڑیں تو معیاری قیمت استعمال ہوگی۔', 'provider.services': 'آپ کی فراہم کردہ خدمات', 'provider.pickCat': 'کم از کم ایک خدمت منتخب کریں', 'provider.availability': 'ہفتہ وار دستیابی',
+  'provider.availHint': 'کسی بھی وقت بکنگ لینے کے لیے تمام دن بند رکھیں۔ ایک وقت پر دو بکنگز خود بخود روک دی جاتی ہیں۔', 'provider.docs': 'جمع شدہ کاغذات',
+  'dash.welcome': 'خوش آمدید، {name}', 'dash.customerSub': 'آپ کی بکنگز کی تازہ صورتحال۔', 'dash.providerSub': 'آپ کے کام اور آمدنی ایک نظر میں۔', 'dash.quick': 'فوری بکنگ', 'dash.viewJobs': 'کام دیکھیں', 'dash.active': 'فعال بکنگز',
+  'dash.completed': 'مکمل', 'dash.services': 'خدمت بُک کریں', 'dash.activeList': 'فعال بکنگز', 'dash.noActive': 'اس وقت کچھ فعال نہیں۔', 'dash.recent': 'حالیہ بکنگز', 'dash.recommended': 'آپ کے لیے تجویز کردہ', 'dash.totalJobs': 'کل کام',
+  'dash.pending': 'زیرِ التوا درخواستیں', 'dash.accepted': 'قبول شدہ کام', 'dash.activeJobs': 'فعال کام', 'dash.earnings': 'کل آمدنی (فرضی)', 'dash.avgRating': 'اوسط ریٹنگ', 'dash.activity': 'حالیہ سرگرمی',
+  'jobs.requests': 'درخواستیں', 'jobs.active': 'فعال', 'jobs.history': 'تاریخ', 'jobs.none': 'ابھی کوئی کام نہیں', 'jobs.noneText': 'آپ کی خدمت اور شہر سے ملتی نئی درخواستیں یہاں نظر آئیں گی۔', 'jobs.accepted': 'کام قبول ہو گیا',
+  'jobs.acceptMsg': 'آپ اس وقت کی پابندی کرتے ہیں۔ گاہک کو فوراً اطلاع ملے گی۔', 'earn.sub': 'ادا شدہ بکنگز سے فرضی آمدنی۔', 'earn.total': 'کل کمائی', 'earn.payments': 'ادائیگیاں', 'earn.none': 'ابھی کوئی ادائیگی نہیں',
+  'earn.noneText': 'گاہکوں کے مکمل کام کی ادائیگی کرتے ہی وہ یہاں نظر آئیں گی۔',
+  // booking
+  'booking.new': 'خدمت بُک کریں', 'booking.newSub': 'ہمیں بتائیں آپ کو کیا چاہیے۔ ہم تصدیق شدہ فراہم کنندگان کو فوراً اطلاع دیں گے۔', 'booking.providerOpt': 'فراہم کنندہ (اختیاری)', 'booking.providerHint': 'خالی چھوڑیں تو پہلا دستیاب فراہم کنندہ قبول کرے گا۔',
+  'booking.anyProvider': 'کوئی بھی دستیاب فراہم کنندہ', 'booking.issue': 'مسئلہ بیان کریں', 'booking.address': 'پتہ', 'booking.date': 'پسندیدہ تاریخ', 'booking.slot': 'وقت کا سلاٹ', 'booking.notes': 'نوٹس', 'booking.summary': 'خلاصہ',
+  'booking.estimate': 'تخمینی قیمت', 'booking.priceNote': 'حتمی قیمت بکنگ کے وقت سہولت طے کرتی ہے۔ فراہم کنندہ کے قبول کرنے کے بعد آپ والٹ سے ادائیگی کرتے ہیں۔', 'booking.confirm': 'بکنگ کی تصدیق کریں',
+  'booking.created': 'بکنگ ہو گئی! ٹریکنگ نمبر {n}', 'booking.none': 'ابھی کوئی بکنگ نہیں', 'booking.noneText': 'اپنی پہلی خدمت بُک کریں اور یہاں ٹریک کریں۔', 'booking.details': 'بکنگ کی تفصیلات', 'booking.customer': 'گاہک',
+  'booking.provider': 'فراہم کنندہ', 'booking.price': 'قیمت', 'booking.amount': 'کام کی مالیت', 'booking.actions': 'اقدامات', 'booking.noActions': 'اس وقت کوئی عمل دستیاب نہیں۔', 'booking.history': 'حالت کی تاریخ', 'booking.note': 'نوٹ (اختیاری)',
+  'booking.confirmStatus': 'کیا آپ کو یقین ہے؟ گاہک اور فراہم کنندہ کو فوراً اطلاع ملے گی۔', 'booking.refundNote': 'یہ بکنگ ادا شدہ ہے۔ رقم خود بخود والٹ میں واپس ہو جائے گی۔', 'booking.updated': 'بکنگ اپڈیٹ ہو گئی',
+  'booking.declineMsg': 'یہ درخواست آپ سے چھپ جائے گی۔ دوسرے فراہم کنندگان اسے اب بھی قبول کر سکتے ہیں۔', 'booking.declined': 'درخواست چھپا دی گئی',
+  'act.accept': 'کام قبول کریں', 'act.onTheWay': 'میں راستے میں ہوں', 'act.start': 'کام شروع کریں', 'act.complete': 'مکمل نشان زد کریں', 'act.reject': 'کام مسترد کریں', 'act.cancel': 'بکنگ منسوخ کریں', 'act.decline': 'دلچسپی نہیں',
+  'act.pay': 'ادا کریں {amount}', 'act.receipt': 'رسید دیکھیں',
+  'pay.title': 'سہولت والٹ سے ادائیگی', 'pay.msg': 'آپ اپنے والٹ سے {amount} ادا کریں گے۔ یہ فرضی ادائیگی ہے۔', 'pay.confirm': 'ابھی ادا کریں', 'pay.success': 'ادائیگی کامیاب',
+  'review.title': 'اس خدمت کو ریٹ کریں', 'review.placeholder': 'چند الفاظ لکھیں (اختیاری)', 'review.submit': 'جائزہ جمع کرائیں', 'review.thanks': 'آپ کے جائزے کا شکریہ!',
+  // wallet & receipt
+  'wallet.title': 'سہولت والٹ', 'wallet.sub': 'ڈیمو کے لیے فرضی والٹ۔ اس میں کوئی اصل رقم شامل نہیں۔', 'wallet.balance': 'دستیاب بیلنس', 'wallet.history': 'لین دین کی تاریخ', 'wallet.none': 'ابھی کوئی لین دین نہیں', 'wallet.after': 'بیلنس',
+  'wallet.reason.WELCOME_BONUS': 'خوش آمدیدی کریڈٹ', 'wallet.reason.BOOKING_PAYMENT': 'بکنگ کی ادائیگی', 'wallet.reason.REFUND': 'رقم کی واپسی', 'wallet.reason.ADMIN_TOPUP': 'ایڈمن ٹاپ اپ', 'wallet.reason.SEED': 'ڈیمو بیلنس',
+  'receipt.title': 'ادائیگی کی رسید', 'receipt.amount': 'رقم', 'receipt.no': 'رسید نمبر', 'receipt.tracking': 'بکنگ ٹریکنگ نمبر', 'receipt.service': 'خدمت', 'receipt.method': 'ادائیگی کا طریقہ', 'receipt.date': 'ادائیگی کی تاریخ',
+  'receipt.ref': 'لین دین کا حوالہ', 'receipt.print': 'رسید پرنٹ کریں', 'receipt.qr': 'اس بکنگ کا عوامی ٹریکنگ صفحہ کھولنے کے لیے اسکین کریں۔ اس میں صرف حالت نظر آتی ہے، آپ کی تفصیلات نہیں۔',
+  // tracking
+  'track.title': 'بکنگ ٹریک کریں', 'track.sub': 'اپنی رسید پر موجود ٹریکنگ نمبر درج کریں (مثلاً SH-2026-0001)۔', 'track.go': 'ٹریک', 'track.notFound': 'بکنگ نہیں ملی', 'track.created': 'بکنگ کی تاریخ',
+  'track.privacy': 'رازداری کے لیے پتے، رابطے کی تفصیلات اور ادائیگی کی معلومات یہاں نہیں دکھائی جاتیں۔',
+  // notifications & profile
+  'notifications.title': 'اطلاعات', 'notifications.markAll': 'سب کو پڑھا ہوا نشان زد کریں', 'notifications.empty': 'آپ سب دیکھ چکے ہیں۔', 'notifications.emptyText': 'نئی اپڈیٹس یہاں فوراً نظر آئیں گی۔', 'notifications.viewAll': 'سب دیکھیں', 'profile.saved': 'پروفائل اپڈیٹ ہو گیا',
+  // admin
+  'admin.sub': 'مارکیٹ پلیس کا جائزہ، لائیو اپڈیٹ۔', 'admin.review': '{n} درخواستوں کا جائزہ لیں', 'admin.customers': 'گاہک', 'admin.providers': 'فراہم کنندگان', 'admin.verified': 'تصدیق شدہ فراہم کنندگان', 'admin.verifiedToast': 'فراہم کنندہ کی تصدیق ہو گئی',
+  'admin.pending': 'زیرِ التوا درخواستیں', 'admin.totalBookings': 'کل بکنگز', 'admin.cancelled': 'منسوخ', 'admin.revenue': 'آمدنی (فرضی)', 'admin.revenueCol': 'آمدنی', 'admin.latest': 'تازہ ترین بکنگز', 'admin.provSub': 'درخواستوں کا جائزہ لیں اور فراہم کنندگان کا انتظام کریں۔',
+  'admin.searchProv': 'نام یا ای میل تلاش کریں', 'admin.noProv': 'کوئی فراہم کنندہ نہیں ملا', 'admin.applied': 'درخواست کی تاریخ', 'admin.verify': 'فراہم کنندہ کی تصدیق کریں', 'admin.reject': 'مسترد کریں', 'admin.suspend': 'معطل کریں', 'admin.unsuspend': 'معطلی ختم کریں',
+  'admin.reason': 'مسترد کرنے کی وجہ', 'admin.reasonOpt': 'وجہ (اختیاری)', 'admin.docs': 'اپ لوڈ شدہ کاغذات', 'admin.verifyMsg': 'فراہم کنندہ کو تصدیق شدہ نشان ملے گا اور وہ بکنگز حاصل کر سکے گا۔', 'admin.rejected': 'درخواست مسترد ہو گئی',
+  'admin.needReason': 'وجہ لکھیں (کم از کم 5 حروف)', 'admin.trackingSearch': 'ٹریکنگ نمبر', 'admin.anyStatus': 'کوئی بھی حالت', 'admin.anyCategory': 'کوئی بھی قسم', 'admin.noMatch': 'ان فلٹرز سے کوئی بکنگ نہیں ملی۔',
+  'admin.searchUsers': 'نام، ای میل یا فون تلاش کریں', 'admin.noUsers': 'کوئی صارف نہیں ملا', 'admin.joined': 'شمولیت', 'admin.topup': 'ٹاپ اپ', 'admin.reactivate': 'دوبارہ فعال کریں', 'admin.topupDone': 'والٹ ٹاپ اپ ہو گیا۔ نیا بیلنس:',
+  'admin.noData': 'ابھی کوئی ڈیٹا نہیں', 'admin.noDataText': 'بکنگز بنتے ہی چارٹ نظر آئیں گے۔ ڈیمو ڈیٹا کے لیے سیڈ اسکرپٹ چلائیں۔', 'admin.analyticsSub': 'MongoDB سے لائیو ڈیٹا۔', 'admin.byStatus': 'حالت کے لحاظ سے بکنگز',
+  'admin.byCategory': 'قسم کے لحاظ سے بکنگز', 'admin.byLocation': 'شہر / علاقے کے لحاظ سے بکنگز', 'admin.revenueTime': 'وقت کے ساتھ آمدنی (30 دن)', 'admin.perf': 'فراہم کنندگان کی کارکردگی', 'admin.jobs': 'کام', 'admin.rating': 'ریٹنگ',
+  'reports.sub': 'ڈیٹا کو اسپریڈ شیٹ کے لیے CSV میں ایکسپورٹ کریں۔', 'reports.bookings': 'بکنگز CSV', 'reports.bookingsD': 'ہر بکنگ حالت، مقام اور قیمت کے ساتھ۔', 'reports.revenue': 'آمدنی CSV', 'reports.revenueD': 'تمام کامیاب اور واپس شدہ ادائیگیاں۔',
+  'reports.providers': 'فراہم کنندگان کی کارکردگی CSV', 'reports.providersD': 'ہر فراہم کنندہ کے کام، ریٹنگ اور آمدنی۔', 'reports.download': 'ڈاؤن لوڈ', 'reports.done': 'رپورٹ ڈاؤن لوڈ ہو گئی',
+};

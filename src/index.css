@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-surface text-ink font-sans antialiased; }
+  html[dir='rtl'] body { @apply font-urdu; line-height: 2; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition disabled:opacity-60 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-dark hover:shadow-lift; }
+  .btn-outline { @apply btn border border-line bg-white hover:bg-brand-light; }
+  .card { @apply rounded-xl2 border border-line bg-white shadow-card; }
+  .input { @apply w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand-light; }
+}
+
+/* Receipts and other printable pages: hide app chrome */
+@media print {
+  body { background: #fff; }
+  .print\:hidden { display: none !important; }
+}
+/* Keep numbers, tracking codes and inputs left-to-right inside RTL pages */
+html[dir='rtl'] input[type='email'], html[dir='rtl'] input[type='tel'], html[dir='rtl'] input[type='number'], html[dir='rtl'] input[type='password'] { direction: ltr; text-align: right; }
+html[dir='rtl'] .input { font-family: inherit; }
